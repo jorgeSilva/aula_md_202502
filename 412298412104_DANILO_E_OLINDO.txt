@@ -1,0 +1,6 @@
+Danilo Emerson Olindo, RA:412298412104
+
+começamos fazendo umas tabelas no paint para termos uma noçao do que iriamos usar para fazer nosso banco de dado, sendo o primeiro passo chamdo MER.
+a partir dai foi mostrado pra gente a chave primaria e estrangeira que sao usadas para permiti que as tabelas se comuniquem, sendo a chave primaria o pricinpal item da tabela e a estrangeira o principal item de outra tabela.
+depois nos usamos o DER no site MIRO que nos permitiu ter uma visao melhor de como as tabelas iria se comunicar e qual delas seria a principal que teria a chave primaria das outras nela ou a chave primaria dela nas outras.
+nos estavamos prontos para criar nosso banco de dados no SQL e faze-lo funcionar usando os codigos para criar o banco de dados ex:create data base(nome do banco de dados) onde ficara salvo todas as tabelas e informacoes, create table(nome da tabela) onde ficara salvo so o que queremos. dai voce pode dizer o que seu banco de dados armazenara como nomes, valores, endereços e muitos outras informaçoes.

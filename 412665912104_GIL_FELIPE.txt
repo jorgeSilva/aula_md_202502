@@ -1,0 +1,42 @@
+O diagrama representa a estrutura de um sistema de gestão de vendas ou comércio.
+Ele mostra como clientes, funcionários, produtos e recibos se relacionam dentro do banco de dados.
+Cada elemento tem um papel essencial no funcionamento do sistema.
+
+O centro de tudo é o RECIBO, que registra cada transação de venda.
+É nele que ficam as informações principais da compra, como:
+valor total, desconto, forma de pagamento, produtos envolvidos e dados fiscais.
+Cada recibo pertence a um cliente e é emitido por um funcionário específico.
+
+Os CLIENTES representam as pessoas que compram produtos na loja.
+Eles possuem dados como nome, CPF, contato e endereço.
+Um cliente pode realizar várias compras ao longo do tempo.
+Por outro lado, cada recibo está sempre ligado a apenas um cliente.
+
+Os FUNCIONÁRIOS são os vendedores responsáveis pelas vendas.
+Eles têm dados como nome, CPF, cargo, salário e carga horária.
+Cada funcionário pode emitir muitos recibos, mas cada recibo pertence a um só funcionário.
+Assim, o sistema identifica quem fez cada venda.
+
+Os PRODUTOS são os itens disponíveis para compra.
+Eles possuem atributos como nome, categoria, preço, quantidade em estoque e validade.
+Um mesmo produto pode aparecer em diversos recibos.
+E cada recibo pode conter vários produtos — criando uma relação “muitos para muitos”.
+Na prática, isso significa que uma tabela intermediária seria usada para registrar os itens de cada venda.
+
+O diagrama também mostra a cardinalidade das relações, indicando quantas ocorrências podem existir entre as entidades.
+Por exemplo, um cliente pode ter de uma a muitas compras (1,n).
+Já cada recibo pertence exatamente a um cliente (1,1).
+O mesmo tipo de lógica se aplica entre funcionário e recibo.
+
+Na operação do sistema, tudo começa com o cadastro dos produtos, clientes e funcionários.
+Quando uma venda acontece, o funcionário realiza o atendimento e gera um recibo.
+O sistema então registra os produtos vendidos, seus preços e quantidades.
+Essas informações atualizam o estoque automaticamente e alimentam relatórios de vendas.
+
+O modelo permite acompanhar o histórico de compras de cada cliente.
+Também facilita identificar o desempenho de cada funcionário.
+Além disso, ajuda na gestão financeira e no controle do estoque da empresa.
+
+Em resumo, esse diagrama representa o coração de um sistema de ponto de venda (PDV).
+Ele garante que todas as informações sobre quem comprou, o que foi vendido e quem vendeu fiquem conectadas.
+O resultado é um sistema organizado, eficiente e confiável, que apoia a tomada de decisões e o bom funcionamento do negócio.

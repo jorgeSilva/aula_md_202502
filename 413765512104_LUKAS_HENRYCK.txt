@@ -1,0 +1,17 @@
+O processo de modelagem de dados é usado para organizar as informações que vão ser armazenadas em um sistema.
+Ele ajuda a entender melhor o que precisa ser criado antes de montar o banco de dados.
+
+Tudo começa com o levantamento de requisitos, que é quando são identificados os dados importantes, como informações de produtos, clientes, funcionários e vendas.
+Depois dessa etapa, é feita a modelagem conceitual, que é representada pelo MER (Modelo Entidade-Relacionamento).
+
+O MER mostra as entidades (como Cliente, Produto, Funcionário e Recibo), seus atributos (por exemplo, nome, CPF, preço, quantidade) e os relacionamentos entre elas (como compra ou venda).
+Esse modelo ajuda a entender de forma visual como as informações se ligam.
+
+A partir do MER, é criado o DER (Diagrama Entidade-Relacionamento), que é o desenho do modelo. Ele mostra graficamente como as entidades estão conectadas e facilita a visualização das ligações,
+como “um cliente faz várias compras” ou “um funcionário realiza várias vendas”.
+
+Depois vem a modelagem lógica, onde o DER é transformado em tabelas com chaves primárias (PK) e estrangeiras (FK). É nessa parte que o modelo começa a tomar forma de banco de dados relacional.
+Por fim, na modelagem física, o banco é realmente criado, usando comandos SQL para gerar as tabelas e os relacionamentos.
+
+Em resumo, o MER e o DER são fundamentais na modelagem de dados, pois ajudam a planejar a estrutura do sistema antes de colocar tudo em prática, garantindo que as informações fiquem organizadas e sem erros.
+
